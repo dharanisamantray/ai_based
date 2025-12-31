@@ -1,0 +1,8 @@
+{
+  "name": " BlindSpot AI++ ",
+  "description": "A high-fidelity AI diagnostic engine that detects hidden risks, logical gaps, and ethical blind spots in any idea or project using Gemini 3 Pro multimodal capabilities.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
